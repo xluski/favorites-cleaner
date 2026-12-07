@@ -18,6 +18,7 @@ jobs:
       - name: Install dependencies
         run: |
           npm install
+          npx expo install expo-asset expo-constants expo-font expo-file-system expo-keep-awake
           npx expo install --fix
 
       - name: Generate the iOS project
