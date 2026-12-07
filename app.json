@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Favorites Cleaner",
+    "slug": "favorites-cleaner",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.example.favoritescleaner" },
+    "android": { "package": "com.example.favoritescleaner" }
+  }
+}
